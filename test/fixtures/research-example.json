@@ -1,0 +1,41 @@
+{
+ "source": "Blockchain IQ",
+ "disclaimer": "Market data and analysis, not investment advice.",
+ "terms": "https://www.blockchainiq.co/terms",
+ "data": {
+  "slug": "btc",
+  "title": "Bitcoin (BTC)",
+  "kicker": "Coin Research",
+  "url": "https://www.blockchainiq.co/research/btc",
+  "publishedAt": "2026-09-25",
+  "ledeUpdatedAt": null,
+  "figuresAsOf": null,
+  "lede": "For four and a half years, one lawsuit held the U.S. crypto industry's regulatory status hostage.",
+  "markdown": "# SEC v. Ripple\n\nFor four and a half years, one lawsuit held the U.S. crypto industry's regulatory status hostage.\n\n### What the court decided\n\n...",
+  "blocks": [
+   {
+    "type": "prose",
+    "heading": "What the court decided",
+    "paragraphs": [
+     "..."
+    ]
+   }
+  ],
+  "footnotes": [
+   "General-circulation research and market commentary. Not investment advice."
+  ],
+  "articles": [],
+  "glossaryTerms": [
+   {
+    "term": "Security",
+    "url": "https://www.blockchainiq.co/glossary/security"
+   }
+  ],
+  "related": [
+   {
+    "label": "All Dispatches",
+    "url": "https://www.blockchainiq.co/dispatch"
+   }
+  ]
+ }
+}
