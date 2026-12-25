@@ -18,6 +18,10 @@ if (dry.paid && !dry.wouldPay) {
 
 const sample = await fetch(`${BASE_URL}/sample`);
 console.log("GET /sample status:", sample.status);
-const body = await sample.json();
-console.log("sample:", JSON.stringify(body.data, null, 2).slice(0, 500));
+const body = await sample.json().catch(() => null);
+if (sample.ok && body?.data) {
+  console.log("sample:", JSON.stringify(body.data, null, 2).slice(0, 500));
+} else {
+  console.log("sample: free /sample unavailable right now (upstream status above); the 402 check above is the paid-path verification.");
+}
 console.log("Dry run complete. Nothing was paid.");
