@@ -127,8 +127,12 @@ with the Solana rail (`@x402/svm`) that this slot is about.
 
 ## Verified paid call
 
-Not yet run. The $0.01 demo above is the reproduction path; once a funded wallet is
-connected, its settlement transaction will be recorded here.
+Run on 2026-12-09: one $0.01 paid x402 call to `/brief` with the `peeranky`
+partner tag, settled in USDC on Base.
+
+- Settlement tx: [`0x690323ec1db419fe0ee4019fbe2cd46c3ba2a1341daa6af2417e5f3cbdbea3e5`](https://basescan.org/tx/0x690323ec1db419fe0ee4019fbe2cd46c3ba2a1341daa6af2417e5f3cbdbea3e5)
+- Blockchain IQ confirmed receipt of this entry on 2026-12-09, with the paid
+  call credited to the `peeranky` partner tag.
 
 ## Security
 
